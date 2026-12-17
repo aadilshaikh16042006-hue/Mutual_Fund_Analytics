@@ -1,0 +1,51 @@
+
+MUTUAL FUND ANALYTICS
+DAY 1 - DATA QUALITY SUMMARY
+
+1. FUND MASTER
+Total schemes: 40
+Total fund houses: 10
+Total columns: 15
+
+2. NAV HISTORY
+Total records: 46,000
+Unique AMFI codes: 40
+Missing scheme codes: 0
+Extra scheme codes: 0
+
+3. FUND CATEGORIES
+Equity: 34
+Debt: 6
+
+4. SUB-CATEGORIES
+Large Cap: 14
+Mid Cap: 7
+Small Cap: 6
+Liquid: 3
+Gilt: 2
+Flexi Cap: 2
+Other categories: 6
+
+5. RISK DISTRIBUTION
+Moderate: 16
+High: 8
+Very High: 6
+Low: 6
+Moderately High: 4
+
+6. PLAN DISTRIBUTION
+Regular: 32
+Direct: 8
+
+7. DATA QUALITY OBSERVATIONS
+- All 40 AMFI codes in Fund Master exist in NAV History.
+- No missing or extra scheme codes were found.
+- Monthly SIP Inflows contains 12 missing values in yoy_growth_pct.
+- Date columns require datetime conversion during data cleaning.
+- External MFAPI scheme mappings require further verification.
+
+CONCLUSION
+The provided historical datasets have passed the
+initial AMFI code consistency check. Further
+cleaning and validation will be performed before
+analytics.

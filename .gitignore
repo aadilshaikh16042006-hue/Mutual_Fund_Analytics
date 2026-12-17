@@ -1,0 +1,5 @@
+data/unverified_live_nav/
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
