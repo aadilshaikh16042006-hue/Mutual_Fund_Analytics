@@ -3,3 +3,4 @@ data/unverified_live_nav/
 __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
+data/*.db
