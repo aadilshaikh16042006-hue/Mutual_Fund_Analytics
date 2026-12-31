@@ -1,0 +1,41 @@
+amfi_code,scheme_name,benchmark,supplied_beta,calculated_beta,beta_difference,benchmark_correlation,beta_observations,beta_review_status
+100016,HDFC Top 100 Fund - Regular Plan - Growth,NIFTY100,0.97,-0.0582684314388089,1.0282684314388089,-0.05162395469288775,1149,Large difference - investigate
+100025,HDFC Short Term Debt Fund - Regular - Growth,Unavailable,0.44,,,,0,Benchmark unavailable
+100033,HDFC Mid-Cap Opportunities Fund - Regular - Growth,NIFTY_MIDCAP150,0.91,0.031025866332786617,0.8789741336672134,0.02920494509185741,1149,Large difference - investigate
+101206,ABSL Frontline Equity Fund - Regular - Growth,NIFTY100,1.03,0.021086316250128034,1.008913683749872,0.01865605003936861,1149,Large difference - investigate
+101207,ABSL Small Cap Fund - Regular - Growth,BSE_SMALLCAP,0.97,-0.0486038840215911,1.018603884021591,-0.04171548404242874,1149,Large difference - investigate
+101208,ABSL Liquid Fund - Regular - Growth,CRISIL_LIQUID,0.43,-0.030176865491843785,0.4601768654918438,-0.030824463696486865,1149,Large difference - investigate
+102885,UTI Nifty 50 Index Fund - Regular - Growth,NIFTY50,0.9,-0.0018841874054637252,0.9018841874054637,-0.0018886842292548845,1149,Large difference - investigate
+102886,UTI Mid Cap Fund - Regular - Growth,NIFTY_MIDCAP150,0.92,-0.04908995809234824,0.9690899580923483,-0.04825277258600847,1149,Large difference - investigate
+102887,UTI Flexi Cap Fund - Regular - Growth,NIFTY500,1.0,-0.01498712534785874,1.0149871253478588,-0.013186674152603805,1149,Large difference - investigate
+118632,Nippon India Large Cap Fund - Regular - Growth,NIFTY100,0.88,-0.008353832126962021,0.8883538321269621,-0.007610358907520613,1149,Large difference - investigate
+118633,Nippon India Large Cap Fund - Direct - Growth,NIFTY100,1.02,-0.036639006718609334,1.0566390067186093,-0.033738623521246784,1149,Large difference - investigate
+118634,Nippon India Small Cap Fund - Regular - Growth,BSE_SMALLCAP,1.03,5.404802887021403e-05,1.0299459519711298,4.740948954617711e-05,1149,Large difference - investigate
+118635,Nippon India ETF Nifty 50 BeES,NIFTY50,1.04,-0.013806609371555967,1.053806609371556,-0.01368336439580116,1149,Large difference - investigate
+118636,Nippon India Gilt Securities Fund - Regular - Growth,CRISIL_GILT,0.37,-0.009714078122207093,0.3797140781222071,-0.010067816602366714,1149,Large difference - investigate
+119092,Axis Bluechip Fund - Regular - Growth,NIFTY100,0.91,0.009730745001153637,0.9002692549988464,0.008990349099901936,1149,Large difference - investigate
+119093,Axis Bluechip Fund - Direct - Growth,NIFTY100,0.87,0.02588321244009315,0.8441167875599068,0.02385799256065957,1149,Large difference - investigate
+119094,Axis Midcap Fund - Regular - Growth,Unavailable,1.0,,,,0,Benchmark unavailable
+119095,Axis Small Cap Fund - Regular - Growth,BSE_SMALLCAP,1.0,-0.045579881508415555,1.0455798815084156,-0.04026048877328504,1149,Large difference - investigate
+119120,SBI Magnum Gilt Fund - Regular Plan - Growth,CRISIL_GILT,0.22,-0.0009345364767221965,0.2209345364767222,-0.0009730785607282772,1149,Large difference - investigate
+119551,SBI Bluechip Fund - Regular Plan - Growth,NIFTY100,0.89,-0.03175144113890972,0.9217514411389097,-0.029782190784633056,1149,Large difference - investigate
+119552,SBI Bluechip Fund - Direct Plan - Growth,NIFTY100,0.87,-0.02615930751351341,0.8961593075135134,-0.0241884718503328,1149,Large difference - investigate
+119598,SBI Small Cap Fund - Regular Plan - Growth,BSE_SMALLCAP,0.89,-0.04755096959775993,0.93755096959776,-0.04187791465473999,1149,Large difference - investigate
+119599,SBI Small Cap Fund - Direct Plan - Growth,BSE_SMALLCAP,1.04,0.011253156883734338,1.0287468431162656,0.009986253472497696,1149,Large difference - investigate
+120503,ICICI Pru Bluechip Fund - Regular - Growth,NIFTY100,0.96,-0.0402689523698206,1.0002689523698205,-0.03738241041361379,1149,Large difference - investigate
+120504,ICICI Pru Bluechip Fund - Direct - Growth,NIFTY100,1.03,0.016232169761417007,1.013767830238583,0.014565757472883979,1149,Large difference - investigate
+120505,ICICI Pru Midcap Fund - Regular - Growth,NIFTY_MIDCAP150,1.0,-0.0015796991881795019,1.0015796991881796,-0.0014596805373872273,1149,Large difference - investigate
+120506,ICICI Pru Value Discovery Fund - Regular - Growth,NIFTY500,0.92,0.054834777448800866,0.8651652225511992,0.049919428034769286,1149,Large difference - investigate
+120507,ICICI Pru Liquid Fund - Regular - Growth,CRISIL_LIQUID,0.26,0.059502471997980075,0.20049752800201992,0.06232062870805658,1149,Large difference - investigate
+120841,Kotak Bluechip Fund - Regular - Growth,NIFTY100,0.93,0.0363563990221998,0.8936436009778003,0.034804756946733385,1149,Large difference - investigate
+120842,Kotak Emerging Equity Fund - Regular - Growth,NIFTY_MIDCAP150,1.0,-0.03507636077772989,1.0350763607777298,-0.03494031103259341,1149,Large difference - investigate
+120843,Kotak Flexicap Fund - Regular - Growth,NIFTY500,0.95,-0.0249452979872582,0.9749452979872582,-0.02177084634197414,1149,Large difference - investigate
+120844,Kotak Liquid Fund - Regular - Growth,CRISIL_LIQUID,0.47,0.023804441389967155,0.4461955586100328,0.02398939256805408,1149,Large difference - investigate
+125497,HDFC Top 100 Fund - Direct Plan - Growth,NIFTY100,0.97,0.04882040425957739,0.9211795957404226,0.0428973108516974,1149,Large difference - investigate
+125498,HDFC Mid-Cap Opportunities Fund - Direct - Growth,NIFTY_MIDCAP150,1.04,0.05923429085211692,0.9807657091478831,0.057532949549977966,1149,Large difference - investigate
+148567,Mirae Asset Large Cap Fund - Regular - Growth,NIFTY100,0.96,0.023683558075848623,0.9363164419241513,0.02150682893088576,1149,Large difference - investigate
+148568,Mirae Asset Emerging Bluechip Fund - Regular - Growth,Unavailable,0.99,,,,0,Benchmark unavailable
+148569,Mirae Asset Tax Saver Fund - Regular - Growth,NIFTY500,0.98,0.03819519001921845,0.9418048099807815,0.029964139022914966,1149,Large difference - investigate
+149322,DSP Top 100 Equity Fund - Regular - Growth,NIFTY100,0.91,-0.0040502711300065344,0.9140502711300066,-0.003636977849925707,1149,Large difference - investigate
+149323,DSP Midcap Fund - Regular - Growth,NIFTY_MIDCAP150,0.98,-0.011374472404232668,0.9913744724042326,-0.01142520254104517,1149,Large difference - investigate
+149324,DSP Small Cap Fund - Regular - Growth,BSE_SMALLCAP,0.98,0.028549997525671295,0.9514500024743286,0.02544789351117409,1149,Large difference - investigate
