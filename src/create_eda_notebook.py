@@ -241,6 +241,7 @@ if missing_charts:
 # ==========================================================
 
 def markdown_cell(content):
+    """Markdown cell."""
     return {
         "cell_type": "markdown",
         "metadata": {},
@@ -249,6 +250,7 @@ def markdown_cell(content):
 
 
 def code_cell(content):
+    """Code cell."""
     return {
         "cell_type": "code",
         "execution_count": None,

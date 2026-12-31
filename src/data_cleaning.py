@@ -12,16 +12,19 @@ PROCESSED_DIR.mkdir(parents=True, exist_ok=True)
 
 # Load and save datasets
 def load_data(filename):
+    """Load data."""
     return pd.read_csv(RAW_DIR / filename)
 
 
 def save_data(df, filename):
+    """Save data."""
     df.to_csv(PROCESSED_DIR / filename, index=False)
     print(f"Cleaned: {filename} | Rows: {len(df)}")
 
 
 # 1. Fund Master
 def clean_fund_master():
+    """Clean fund master."""
     df = load_data("01_fund_master.csv")
 
     df["launch_date"] = pd.to_datetime(df["launch_date"])
@@ -32,6 +35,7 @@ def clean_fund_master():
 
 # 2. NAV History
 def clean_nav_history():
+    """Clean nav history."""
     df = load_data("02_nav_history.csv")
 
     df["date"] = pd.to_datetime(df["date"])
@@ -70,6 +74,7 @@ def clean_nav_history():
 
 # 3. AUM Data
 def clean_aum():
+    """Clean aum."""
     df = load_data("03_aum_by_fund_house.csv")
 
     df["date"] = pd.to_datetime(df["date"])
@@ -81,6 +86,7 @@ def clean_aum():
 
 # 4. Monthly SIP Inflows
 def clean_monthly_sip():
+    """Clean monthly sip."""
     df = load_data("04_monthly_sip_inflows.csv")
 
     df["month"] = pd.to_datetime(
@@ -96,6 +102,7 @@ def clean_monthly_sip():
 
 # 5. Category Inflows
 def clean_category_inflows():
+    """Clean category inflows."""
     df = load_data("05_category_inflows.csv")
 
     df["month"] = pd.to_datetime(
@@ -110,6 +117,7 @@ def clean_category_inflows():
 
 # 6. Industry Folio Count
 def clean_folio_count():
+    """Clean folio count."""
     df = load_data("06_industry_folio_count.csv")
 
     df["month"] = pd.to_datetime(
@@ -124,6 +132,7 @@ def clean_folio_count():
 
 # 7. Scheme Performance
 def clean_scheme_performance():
+    """Clean scheme performance."""
     df = load_data("07_scheme_performance.csv")
 
     columns = [
@@ -155,6 +164,7 @@ def clean_scheme_performance():
 
 # 8. Investor Transactions
 def clean_transactions():
+    """Clean transactions."""
     df = load_data("08_investor_transactions.csv")
 
     df["transaction_date"] = pd.to_datetime(
@@ -183,6 +193,7 @@ def clean_transactions():
 
 # 9. Portfolio Holdings
 def clean_portfolio_holdings():
+    """Clean portfolio holdings."""
     df = load_data("09_portfolio_holdings.csv")
 
     df["portfolio_date"] = pd.to_datetime(
@@ -197,6 +208,7 @@ def clean_portfolio_holdings():
 
 # 10. Benchmark Indices
 def clean_benchmarks():
+    """Clean benchmarks."""
     df = load_data("10_benchmark_indices.csv")
 
     df["date"] = pd.to_datetime(df["date"])
@@ -213,6 +225,7 @@ def clean_benchmarks():
 
 # Run all cleaning tasks
 def main():
+    """Main."""
     print("\nMUTUAL FUND ANALYTICS - DATA CLEANING\n")
 
     clean_fund_master()

@@ -32,6 +32,7 @@ engine = create_engine(f"sqlite:///{DB_PATH.as_posix()}")
 # Enable foreign key checking
 @event.listens_for(engine, "connect")
 def enable_foreign_keys(dbapi_connection, connection_record):
+    """Enable foreign keys."""
     dbapi_connection.execute("PRAGMA foreign_keys = ON")
 
 

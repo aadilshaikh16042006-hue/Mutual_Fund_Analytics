@@ -8,6 +8,7 @@ REPORT_DIR = BASE_DIR / "reports"
 
 
 def recommend_funds(risk_appetite):
+    """Recommend funds."""
     risk_mapping = {
         "Low": ["Low"],
         "Moderate": ["Moderate", "Moderately High"],
